@@ -24,7 +24,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "html": "Machine learning researcher building deep learning methods for medical imaging and other data-scarce settings. Experience across vision, language technologies and scientific modeling, with strong Python and PyTorch skills."
+     "html": "Machine learning researcher who builds deep learning systems for problems where data is limited, noisy, or expensive to collect. Experience spans agentic AI pipelines, contrastive and multiple-instance learning, transfer learning from pretrained models, and evaluation methodology for language technologies."
     }
    ],
    "subsections": []
@@ -45,6 +45,7 @@
        "date": "Since Feb.&nbsp;2026",
        "title": "ML Research Assistant",
        "bullets": [
+        "Built an agentic AI pipeline for sarcoma GTV/CTV segmentation on MRI, achieving mean Dice of 83%.",
         "Achieved 76% AUC in two-year sarcoma metastasis prediction under data-scarce conditions (51 samples) using a Multi-Instance Contrastive Learning pipeline.",
         "Achieved a 99% AUC for locating tumors in sarcoma patients’ MRI scans by fine-tuning a RadImageNet-pretrained ResNet-50.",
         "Implemented an MRI preprocessing workflow featuring N4 bias field correction, fat/muscle-based intensity normalization, and spatial resampling."
@@ -103,9 +104,9 @@
      "type": "publication",
      "authors": "<strong>Kazemi, N.</strong>, Vallières, M., Gorelik, N. Tsui, J",
      "year": "2026",
-     "title": "Predicting soft-tissue sarcoma metastasis risk from MRI under data scarcity: A patch-based deep attention multiple-instance learning approach",
+     "title": "Multiple-Instance Contrastive Learning for Predicting Lung Metastasis from Pretreatment MRI in Soft-Tissue Sarcoma",
      "url": null,
-     "prefix": "In preparation for",
+     "prefix": "Submitted to",
      "venue": "RSNA’s Radiology: Artificial Intelligence",
      "acronym": "RadAI",
      "notes": [
